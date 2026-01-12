@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0d0d0d">
+    <meta name="description" content="Forex Trading Clock Widget - Track market sessions worldwide">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAACXBIWXMAAAsTAAALEwEAmpwYAAAFFmlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDUgNzkuMTYzNDk5LCAyMDE4LzA4LzEzLTE2OjQwOjIyICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ0MgMjAxOSAoTWFjaW50b3NoKSIgeG1wOkNyZWF0ZURhdGU9IjIwMjQtMDQtMTJUMTA6MDA6MDAtMDc6MDAiIHhtcDpNb2RpZnlEYXRlPSIyMDI0LTA0LTEyVDEwOjAwOjAwLTA3OjAwIiB4bXA6TWV0YWRhdGFEYXRlPSIyMDI0LTA0LTEyVDEwOjAwOjAwLTA3OjAwIiBkYzpmb3JtYXQ9ImltYWdlL3BuZyIgcGhvdG9zaG9wOkNvbG9yTW9kZT0iMyIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDoxMjM0NTY3OC0xMjM0LTU2NzgtMTIzNC0xMjM0NTY3ODAxMjMiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6MTIzNDU2NzgtMTIzNC01Njc4LTEyMzQtMTIzNDU2NzgwMTIzIiB4bXBNTTpPcmlnaW5hbERvY3VtZW50SUQ9InhtcC5kaWQ6MTIzNDU2NzgtMTIzNC01Njc4LTEyMzQtMTIzNDU2NzgwMTIzIj4gPHhtcE1NOkhpc3Rvcnk+IDxyZGY6U2VxPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0iY3JlYXRlZCIgc3RFdnQ6aW5zdGFuY2VJRD0ieG1wLmlpZDoxMjM0NTY3OC0xMjM0LTU2NzgtMTIzNC0xMjM0NTY3ODAxMjMiIHN0RXZ0OndoZW49IjIwMjQtMDQtMTJUMTA6MDA6MDAtMDc6MDAiIHN0RXZ0OnNvZnR3YXJlQWdlbnQ9IkFkb2JlIFBob3Rvc2hvcCBDQyAyMDE5IChNYWNpbnRvc2gpIi8+IDwvcmRmOlNlcT4gPC94bXBNTTpIaXN0b3J5PiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PgAAAAd0SU1FB+gMEBQmJydqL3EAAAAZdEVYdFNvZnR3YXJlAHBhaW50Lm5ldCA0LjAuMjWx/pEAAAAqSURBVHic7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAAAA4I4BjW4AAfqv5O0AAAAASUVORK5CYII=">
+    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAACXBIWXMAAAsTAAALEwEAmpwYAAAFFmlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDUgNzkuMTYzNDk5LCAyMDE4LzA4LzEzLTE2OjQwOjIyICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ0MgMjAxOSAoTWFjaW50b3NoKSIgeG1wOkNyZWF0ZURhdGU9IjIwMjQtMDQtMTJUMTA6MDA6MDAtMDc6MDAiIHhtcDpNb2RpZnlEYXRlPSIyMDI0LTA0LTEyVDEwOjAwOjAwLTA3OjAwIiB4bXA6TWV0YWRhdGFEYXRlPSIyMDI0LTA0LTEyVDEwOjAwOjAwLTA3OjAwIiBkYzpmb3JtYXQ9ImltYWdlL3BuZyIgcGhvdG9zaG9wOkNvbG9yTW9kZT0iMyIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDoxMjM0NTY3OC0xMjM0LTU2NzgtMTIzNC0xMjM0NTY3ODAxMjMiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6MTIzNDU2NzgtMTIzNC01Njc4LTEyMzQtMTIzNDU2NzgwMTIzIiB4bXBNTTpPcmlnaW5hbERvY3VtZW50SUQ9InhtcC5kaWQ6MTIzNDU2NzgtMTIzNC01Njc4LTEyMzQtMTIzNDU2NzgwMTIzIj4gPHhtcE1NOkhpc3Rvcnk+IDxyZGY6U2VxPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0iY3JlYXRlZCIgc3RFdnQ6aW5zdGFuY2VJRD0ieG1wLmlpZDoxMjM0NTY3OC0xMjM0LTU2NzgtMTIzNC0xMjM0NTY3ODAxMjMiIHN0RXZ0OndoZW49IjIwMjQtMDQtMTJUMTA6MDA6MDAtMDc6MDAiIHN0RXZ0OnNvZnR3YXJlQWdlbnQ9IkFkb2JlIFBob3Rvc2hvcCBDQyAyMDE5IChNYWNpbnRvc2gpIi8+IDwvcmRmOlNlcT4gPC94bXBNTTpIaXN0b3J5PiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PgAAAAd0SU1FB+gMEBQmJydqL3EAAAAZdEVYdFNvZnR3YXJlAHBhaW50Lm5ldCA0LjAuMjWx/pEAAAAqSURBVHic7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAAAA4I4BjW4AAfqv5O0AAAAASUVORK5CYII=">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-primary: #0d0d0d;
+            --bg-secondary: #1a1a1a;
+            --bg-card: #1e1e1e;
+            --text-primary: #e0e0e0;
+            --text-secondary: #888;
+            --text-muted: #555;
+            --shadow-light: rgba(255, 255, 255, 0.03);
+            --shadow-dark: rgba(0, 0, 0, 0.5);
+        }
+
+        html, body {
+            height: 100%;
+            overflow: hidden;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(145deg, #1a1a1a, #0d0d0d);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: env(safe-area-inset-top, 20px) env(safe-area-inset-right, 20px) env(safe-area-inset-bottom, 20px) env(safe-area-inset-left, 20px);
+            overscroll-behavior: none;
+            -webkit-tap-highlight-color: transparent;
+            touch-action: manipulation;
+        }
+
+        /* Hide scrollbar */
+        ::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* App-like container */
+        .app-container {
+            width: 100%;
+            height: 100%;
+            max-width: 420px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .widget {
+            width: 100%;
+            max-width: 380px;
+            background: linear-gradient(145deg, #1e1e1e, #151515);
+            border-radius: 30px;
+            padding: 30px 25px;
+            box-shadow: 
+                8px 8px 20px #0a0a0a,
+                -8px -8px 20px #2a2a2a,
+                inset 1px 1px 2px rgba(255,255,255,0.05);
+        }
+
+        /* Clock Section */
+        .clock-container {
+            background: linear-gradient(145deg, #1a1a1a, #141414);
+            border-radius: 25px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 
+                inset 4px 4px 10px #0a0a0a,
+                inset -4px -4px 10px #252525;
+        }
+
+        .time-display {
+            font-family: 'Orbitron', monospace;
+            font-size: 3.5rem;
+            font-weight: 700;
+            text-align: center;
+            color: #e0e0e0;
+            text-shadow: 0 0 20px rgba(255,255,255,0.1);
+            letter-spacing: 4px;
+        }
+
+        .time-display .seconds {
+            font-size: 1.5rem;
+            color: #666;
+            vertical-align: super;
+        }
+
+        .time-display .ampm {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #888;
+            margin-left: 10px;
+            letter-spacing: 2px;
+        }
+
+        .date-display {
+            text-align: center;
+            color: #555;
+            font-size: 0.9rem;
+            margin-top: 8px;
+            font-weight: 400;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .timezone-label {
+            text-align: center;
+            color: #444;
+            font-size: 0.75rem;
+            margin-top: 5px;
+            letter-spacing: 1px;
+        }
+
+        /* Sessions Section */
+        .sessions-title {
+            color: #555;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .sessions-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .session-card {
+            background: linear-gradient(145deg, #1c1c1c, #151515);
+            border-radius: 18px;
+            padding: 18px 15px;
+            box-shadow: 
+                4px 4px 12px #0a0a0a,
+                -4px -4px 12px #262626;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .session-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--session-color), transparent);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .session-card.active::before {
+            opacity: 1;
+        }
+
+        .session-card.active {
+            box-shadow: 
+                4px 4px 12px #0a0a0a,
+                -4px -4px 12px #262626,
+                0 0 20px var(--session-glow);
+        }
+
+        .session-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .session-name {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #888;
+            transition: color 0.3s ease;
+        }
+
+        .session-card.active .session-name {
+            color: #e0e0e0;
+        }
+
+        .session-indicator {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #333;
+            box-shadow: inset 1px 1px 3px #1a1a1a;
+            transition: all 0.3s ease;
+        }
+
+        .session-card.active .session-indicator {
+            background: var(--session-color);
+            box-shadow: 0 0 10px var(--session-color);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.6; }
+        }
+
+        .session-time {
+            font-family: 'Orbitron', monospace;
+            font-size: 0.75rem;
+            color: #555;
+            letter-spacing: 1px;
+        }
+
+        .session-card.active .session-time {
+            color: #777;
+        }
+
+        .session-status {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 8px;
+            color: #444;
+            transition: color 0.3s ease;
+        }
+
+        .session-card.active .session-status {
+            color: var(--session-color);
+        }
+
+        /* Session Colors */
+        .session-card.sydney {
+            --session-color: #00d4aa;
+            --session-glow: rgba(0, 212, 170, 0.1);
+        }
+
+        .session-card.tokyo {
+            --session-color: #ff6b6b;
+            --session-glow: rgba(255, 107, 107, 0.1);
+        }
+
+        .session-card.london {
+            --session-color: #4dabf7;
+            --session-glow: rgba(77, 171, 247, 0.1);
+        }
+
+        .session-card.newyork {
+            --session-color: #ffd43b;
+            --session-glow: rgba(255, 212, 59, 0.1);
+        }
+
+        /* Overlap Indicator */
+        .overlap-section {
+            margin-top: 20px;
+            background: linear-gradient(145deg, #1a1a1a, #141414);
+            border-radius: 15px;
+            padding: 15px;
+            box-shadow: 
+                inset 3px 3px 8px #0a0a0a,
+                inset -3px -3px 8px #222;
+        }
+
+        .overlap-title {
+            font-size: 0.65rem;
+            color: #444;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+            text-align: center;
+        }
+
+        .overlap-text {
+            font-size: 0.8rem;
+            color: #666;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        .overlap-text.high-volume {
+            color: #ffd43b;
+            text-shadow: 0 0 10px rgba(255, 212, 59, 0.3);
+        }
+
+        /* Market Status Bar */
+        .market-status {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            margin-top: 20px;
+            padding: 12px;
+            background: linear-gradient(145deg, #1a1a1a, #141414);
+            border-radius: 12px;
+            box-shadow: 
+                inset 2px 2px 6px #0a0a0a,
+                inset -2px -2px 6px #222;
+        }
+
+        .market-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #2ecc71;
+            animation: pulse 1.5s infinite;
+        }
+
+        .market-dot.closed {
+            background: #e74c3c;
+            animation: none;
+        }
+
+        .market-label {
+            font-size: 0.7rem;
+            color: #555;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Session Modal */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            padding: 20px;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-content {
+            background: linear-gradient(145deg, #1e1e1e, #151515);
+            border-radius: 30px;
+            padding: 30px 25px;
+            max-width: 340px;
+            width: 100%;
+            box-shadow: 
+                10px 10px 30px rgba(0, 0, 0, 0.6),
+                -10px -10px 30px rgba(255, 255, 255, 0.03);
+            transform: scale(0.8) translateY(20px);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .modal-overlay.active .modal-content {
+            transform: scale(1) translateY(0);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(145deg, #2a2a2a, #1a1a1a);
+            border-radius: 50%;
+            border: none;
+            color: #666;
+            font-size: 18px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 
+                4px 4px 10px #0a0a0a,
+                -4px -4px 10px #2a2a2a;
+            transition: all 0.2s ease;
+        }
+
+        .modal-close:hover {
+            color: #e0e0e0;
+            transform: scale(1.1);
+        }
+
+        .modal-header {
+            text-align: center;
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #2a2a2a;
+        }
+
+        .modal-flag {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .modal-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #e0e0e0;
+            margin-bottom: 5px;
+        }
+
+        .modal-timezone {
+            font-size: 0.8rem;
+            color: #555;
+            letter-spacing: 2px;
+        }
+
+        .modal-info-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 12px 15px;
+            background: linear-gradient(145deg, #1a1a1a, #141414);
+            border-radius: 15px;
+            box-shadow: 
+                inset 3px 3px 8px #0a0a0a,
+                inset -3px -3px 8px #222;
+        }
+
+        .modal-info-label {
+            font-size: 0.75rem;
+            color: #555;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .modal-info-value {
+            font-family: 'Orbitron', monospace;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        .modal-countdown {
+            text-align: center;
+            margin-top: 20px;
+            padding: 20px;
+            background: linear-gradient(145deg, #1a1a1a, #141414);
+            border-radius: 20px;
+            box-shadow: 
+                inset 4px 4px 10px #0a0a0a,
+                inset -4px -4px 10px #252525;
+        }
+
+        .modal-countdown-label {
+            font-size: 0.7rem;
+            color: #555;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .modal-countdown-time {
+            font-family: 'Orbitron', monospace;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--modal-color, #e0e0e0);
+            letter-spacing: 3px;
+        }
+
+        .modal-countdown-text {
+            font-size: 0.75rem;
+            color: #666;
+            margin-top: 8px;
+        }
+
+        .modal-progress {
+            margin-top: 15px;
+            height: 6px;
+            background: #1a1a1a;
+            border-radius: 3px;
+            overflow: hidden;
+            box-shadow: inset 1px 1px 3px #0a0a0a;
+        }
+
+        .modal-progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--modal-color), var(--modal-color-light));
+            border-radius: 3px;
+            transition: width 0.5s ease;
+        }
+
+        /* Modal Colors */
+        .modal-content.sydney {
+            --modal-color: #00d4aa;
+            --modal-color-light: #40e8c4;
+        }
+
+        .modal-content.tokyo {
+            --modal-color: #ff6b6b;
+            --modal-color-light: #ff9b9b;
+        }
+
+        .modal-content.london {
+            --modal-color: #4dabf7;
+            --modal-color-light: #7dc3f9;
+        }
+
+        .modal-content.newyork {
+            --modal-color: #ffd43b;
+            --modal-color-light: #ffe580;
+        }
+
+        /* Touch feedback */
+        .session-card {
+            cursor: pointer;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .session-card:active {
+            transform: scale(0.98);
+        }
+
+        .session-card::after {
+            content: '👆';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 0.7rem;
+            opacity: 0;
+            transition: opacity 0.2s ease;
+        }
+
+        .session-card:hover::after {
+            opacity: 0.3;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+    <div class="widget">
+        <!-- Clock Display -->
+        <div class="clock-container">
+            <div class="time-display">
+                <span id="hours">00</span>:<span id="minutes">00</span><span class="seconds" id="seconds">00</span>
+                <span class="ampm" id="ampm">AM</span>
+            </div>
+            <div class="date-display" id="date">Monday, January 1</div>
+            <div class="timezone-label" id="timezone">UTC +00:00</div>
+        </div>
+
+        <!-- Forex Sessions -->
+        <div class="sessions-title">Market Sessions</div>
+        <div class="sessions-container">
+            <div class="session-card sydney" id="sydney-session">
+                <div class="session-header">
+                    <span class="session-name">🇦🇺 Sydney</span>
+                    <div class="session-indicator"></div>
+                </div>
+                <div class="session-time">22:00 - 07:00 UTC</div>
+                <div class="session-status">Closed</div>
+            </div>
+
+            <div class="session-card tokyo" id="tokyo-session">
+                <div class="session-header">
+                    <span class="session-name">🇯🇵 Tokyo</span>
+                    <div class="session-indicator"></div>
+                </div>
+                <div class="session-time">00:00 - 09:00 UTC</div>
+                <div class="session-status">Closed</div>
+            </div>
+
+            <div class="session-card london" id="london-session">
+                <div class="session-header">
+                    <span class="session-name">🇬🇧 London</span>
+                    <div class="session-indicator"></div>
+                </div>
+                <div class="session-time">08:00 - 17:00 UTC</div>
+                <div class="session-status">Closed</div>
+            </div>
+
+            <div class="session-card newyork" id="newyork-session">
+                <div class="session-header">
+                    <span class="session-name">🇺🇸 New York</span>
+                    <div class="session-indicator"></div>
+                </div>
+                <div class="session-time">13:00 - 22:00 UTC</div>
+                <div class="session-status">Closed</div>
+            </div>
+        </div>
+
+        <!-- Overlap Section -->
+        <div class="overlap-section">
+            <div class="overlap-title">Session Overlap</div>
+            <div class="overlap-text" id="overlap-info">No overlap</div>
+        </div>
+
+        <!-- Market Status -->
+        <div class="market-status">
+            <div class="market-dot" id="market-dot"></div>
+            <span class="market-label" id="market-label">Market Open</span>
+        </div>
+    </div>
+    </div>
+
+    <!-- Session Detail Modal -->
+    <div class="modal-overlay" id="session-modal">
+        <div class="modal-content" id="modal-content">
+            <button class="modal-close" id="modal-close">✕</button>
+            <div class="modal-header">
+                <span class="modal-flag" id="modal-flag">🇦🇺</span>
+                <div class="modal-title" id="modal-title">Sydney</div>
+                <div class="modal-timezone" id="modal-timezone">UTC +10:00 / +11:00</div>
+            </div>
+            
+            <div class="modal-info-row">
+                <span class="modal-info-label">Start Time</span>
+                <span class="modal-info-value" id="modal-start">22:00 UTC</span>
+            </div>
+            
+            <div class="modal-info-row">
+                <span class="modal-info-label">End Time</span>
+                <span class="modal-info-value" id="modal-end">07:00 UTC</span>
+            </div>
+            
+            <div class="modal-info-row">
+                <span class="modal-info-label">Duration</span>
+                <span class="modal-info-value" id="modal-duration">9 hours</span>
+            </div>
+            
+            <div class="modal-info-row">
+                <span class="modal-info-label">Local Time</span>
+                <span class="modal-info-value" id="modal-local">07:00 AM</span>
+            </div>
+            
+            <div class="modal-countdown">
+                <div class="modal-countdown-label" id="modal-countdown-label">Time Until Opens</div>
+                <div class="modal-countdown-time" id="modal-countdown-time">05:23:45</div>
+                <div class="modal-countdown-text" id="modal-countdown-text">Opening in</div>
+                <div class="modal-progress">
+                    <div class="modal-progress-bar" id="modal-progress-bar" style="width: 0%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Forex Session Times (in UTC hours)
+        const sessions = {
+            sydney: { 
+                start: 22, 
+                end: 7, 
+                element: 'sydney-session',
+                name: 'Sydney',
+                flag: '🇦🇺',
+                timezone: 'UTC +10:00 / +11:00',
+                duration: '9 hours'
+            },
+            tokyo: { 
+                start: 0, 
+                end: 9, 
+                element: 'tokyo-session',
+                name: 'Tokyo',
+                flag: '🇯🇵',
+                timezone: 'UTC +09:00',
+                duration: '9 hours'
+            },
+            london: { 
+                start: 8, 
+                end: 17, 
+                element: 'london-session',
+                name: 'London',
+                flag: '🇬🇧',
+                timezone: 'UTC +00:00',
+                duration: '9 hours'
+            },
+            newyork: { 
+                start: 13, 
+                end: 22, 
+                element: 'newyork-session',
+                name: 'New York',
+                flag: '🇺🇸',
+                timezone: 'UTC -05:00',
+                duration: '9 hours'
+            }
+        };
+
+        let currentModalSession = null;
+        let countdownInterval = null;
+
+        function isSessionActive(session, utcHour) {
+            if (session.start < session.end) {
+                return utcHour >= session.start && utcHour < session.end;
+            } else {
+                return utcHour >= session.start || utcHour < session.end;
+            }
+        }
+
+        function updateClock() {
+            const now = new Date();
+            const utcHours = now.getUTCHours();
+            
+            // Get local time in 12-hour format
+            let localHours = now.getHours();
+            const localMinutes = now.getMinutes();
+            const localSeconds = now.getSeconds();
+            const amPm = localHours >= 12 ? 'PM' : 'AM';
+            
+            // Convert to 12-hour format
+            localHours = localHours % 12;
+            localHours = localHours ? localHours : 12; // Convert 0 to 12
+
+            // Update time display with LOCAL time (12-hour format)
+            document.getElementById('hours').textContent = String(localHours).padStart(2, '0');
+            document.getElementById('minutes').textContent = String(localMinutes).padStart(2, '0');
+            document.getElementById('seconds').textContent = String(localSeconds).padStart(2, '0');
+            
+            // Update AM/PM indicator
+            document.getElementById('ampm').textContent = amPm;
+
+            // Update date with LOCAL date
+            const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+            const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+            const dayName = days[now.getDay()];
+            const monthName = months[now.getMonth()];
+            const date = now.getDate();
+            document.getElementById('date').textContent = `${dayName}, ${monthName} ${date}`;
+
+            // Update timezone to show local timezone
+            const offset = -now.getTimezoneOffset();
+            const offsetHours = Math.floor(Math.abs(offset) / 60);
+            const offsetMinutes = Math.abs(offset) % 60;
+            const offsetSign = offset >= 0 ? '+' : '-';
+            const offsetString = offsetMinutes > 0 
+                ? `${offsetSign}${String(offsetHours).padStart(2, '0')}:${String(offsetMinutes).padStart(2, '0')}`
+                : `${offsetSign}${String(offsetHours).padStart(2, '0')}:00`;
+            document.getElementById('timezone').textContent = `UTC ${offsetString}`;
+
+            // Update sessions
+            let activeSessions = [];
+            const dayOfWeek = now.getUTCDay();
+            const isWeekend = dayOfWeek === 0 || dayOfWeek === 6;
+
+            Object.keys(sessions).forEach(key => {
+                const session = sessions[key];
+                const element = document.getElementById(session.element);
+                const statusElement = element.querySelector('.session-status');
+                const isActive = !isWeekend && isSessionActive(session, utcHours);
+
+                if (isActive) {
+                    element.classList.add('active');
+                    statusElement.textContent = 'Open';
+                    activeSessions.push(key);
+                } else {
+                    element.classList.remove('active');
+                    statusElement.textContent = isWeekend ? 'Weekend' : 'Closed';
+                }
+            });
+
+            // Update overlap info
+            const overlapElement = document.getElementById('overlap-info');
+            if (activeSessions.length >= 2) {
+                const sessionNames = activeSessions.map(s => s.charAt(0).toUpperCase() + s.slice(1));
+                overlapElement.textContent = sessionNames.join(' + ') + ' Overlap';
+                overlapElement.classList.add('high-volume');
+            } else if (activeSessions.length === 1) {
+                overlapElement.textContent = activeSessions[0].charAt(0).toUpperCase() + activeSessions[0].slice(1) + ' Active';
+                overlapElement.classList.remove('high-volume');
+            } else {
+                overlapElement.textContent = isWeekend ? 'Markets Closed (Weekend)' : 'Low Volume Period';
+                overlapElement.classList.remove('high-volume');
+            }
+
+            // Update market status
+            const marketDot = document.getElementById('market-dot');
+            const marketLabel = document.getElementById('market-label');
+            if (isWeekend) {
+                marketDot.classList.add('closed');
+                marketLabel.textContent = 'Markets Closed';
+            } else if (activeSessions.length > 0) {
+                marketDot.classList.remove('closed');
+                marketLabel.textContent = 'Markets Open';
+            } else {
+                marketDot.classList.remove('closed');
+                marketLabel.textContent = 'Low Activity';
+            }
+        }
+
+        // Initial update
+        updateClock();
+
+        // Update every second
+        setInterval(updateClock, 1000);
+
+        // Modal Functions
+        function openModal(sessionKey) {
+            const session = sessions[sessionKey];
+            if (!session) return;
+            
+            currentModalSession = sessionKey;
+            const modal = document.getElementById('session-modal');
+            const modalContent = document.getElementById('modal-content');
+            
+            // Set modal class for styling
+            modalContent.className = 'modal-content ' + sessionKey;
+            
+            // Set modal content
+            document.getElementById('modal-flag').textContent = session.flag;
+            document.getElementById('modal-title').textContent = session.name;
+            document.getElementById('modal-timezone').textContent = session.timezone;
+            document.getElementById('modal-start').textContent = formatTime(session.start) + ' UTC';
+            document.getElementById('modal-end').textContent = formatTime(session.end) + ' UTC';
+            document.getElementById('modal-duration').textContent = session.duration;
+            
+            // Update modal info
+            updateModalCountdown();
+            
+            // Show modal
+            modal.classList.add('active');
+            
+            // Start countdown update
+            if (countdownInterval) clearInterval(countdownInterval);
+            countdownInterval = setInterval(updateModalCountdown, 1000);
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('session-modal');
+            modal.classList.remove('active');
+            currentModalSession = null;
+            if (countdownInterval) {
+                clearInterval(countdownInterval);
+                countdownInterval = null;
+            }
+        }
+
+        function formatTime(hour) {
+            if (hour < 0) hour += 24;
+            return String(hour).padStart(2, '0') + ':00';
+        }
+
+        function formatDuration(ms) {
+            const hours = Math.floor(ms / (1000 * 60 * 60));
+            const minutes = Math.floor((ms % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((ms % (1000 * 60)) / 1000);
+            return `${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+        }
+
+        function getSessionDurationMs(session) {
+            const start = new Date();
+            start.setUTCHours(session.start, 0, 0, 0);
+            let end = new Date(start);
+            end.setUTCHours(session.end, 0, 0, 0);
+            if (session.start > session.end) {
+                end.setDate(end.getDate() + 1);
+            }
+            return end - start;
+        }
+
+        function updateModalCountdown() {
+            if (!currentModalSession) return;
+            
+            const session = sessions[currentModalSession];
+            const now = new Date();
+            const utcHours = now.getUTCHours();
+            const utcMinutes = now.getMinutes();
+            const utcSeconds = now.getSeconds();
+            const dayOfWeek = now.getUTCDay();
+            const isWeekend = dayOfWeek === 0 || dayOfWeek === 6;
+            const isActive = !isWeekend && isSessionActive(session, utcHours);
+            
+            // Calculate start and end times
+            let startTime = new Date();
+            startTime.setUTCHours(session.start, 0, 0, 0);
+            let endTime = new Date();
+            endTime.setUTCHours(session.end, 0, 0, 0);
+            
+            // Handle overnight sessions
+            if (session.start > session.end) {
+                if (utcHours < session.end) {
+                    // We're in the same day, end is today, start was yesterday
+                    startTime.setDate(startTime.getDate() - 1);
+                } else {
+                    endTime.setDate(endTime.getDate() + 1);
+                }
+            }
+            
+            const durationMs = getSessionDurationMs(session);
+            
+            // Update local time display
+            const offset = -now.getTimezoneOffset();
+            const localStart = new Date(startTime.getTime() + offset * 60000);
+            const localEnd = new Date(endTime.getTime() + offset * 60000);
+            const localStartHours = localStart.getHours();
+            const localEndHours = localEnd.getHours();
+            const localStartAmpm = localStartHours >= 12 ? 'PM' : 'AM';
+            const localEndAmpm = localEndHours >= 12 ? 'PM' : 'AM';
+            const localStart12 = localStartHours % 12 || 12;
+            const localEnd12 = localEndHours % 12 || 12;
+            document.getElementById('modal-local').textContent = 
+                `${localStart12}:00 ${localStartAmpm} - ${localEnd12}:00 ${localEndAmpm}`;
+            
+            const countdownElement = document.getElementById('modal-countdown-time');
+            const countdownLabel = document.getElementById('modal-countdown-label');
+            const countdownText = document.getElementById('modal-countdown-text');
+            const progressBar = document.getElementById('modal-progress-bar');
+            
+            if (isWeekend) {
+                countdownElement.textContent = 'Weekend';
+                countdownLabel.textContent = 'Market Closed';
+                countdownText.textContent = 'Trading resumes Monday';
+                progressBar.style.width = '0%';
+            } else if (isActive) {
+                // Time until close
+                const timeUntilClose = endTime - now;
+                countdownElement.textContent = formatDuration(timeUntilClose);
+                countdownLabel.textContent = 'Time Until Close';
+                countdownText.textContent = 'Closing in';
+                
+                // Calculate progress (how much time has passed)
+                const timeSinceStart = now - startTime;
+                const progress = Math.min((timeSinceStart / durationMs) * 100, 100);
+                progressBar.style.width = progress + '%';
+            } else {
+                // Time until open
+                let nextStart = new Date(startTime);
+                if (now > startTime) {
+                    nextStart.setDate(nextStart.getDate() + 1);
+                }
+                const timeUntilOpen = nextStart - now;
+                countdownElement.textContent = formatDuration(timeUntilOpen);
+                countdownLabel.textContent = 'Time Until Opens';
+                countdownText.textContent = 'Opening in';
+                progressBar.style.width = '0%';
+            }
+        }
+
+        // Modal Event Listeners
+        document.querySelectorAll('.session-card').forEach(card => {
+            card.addEventListener('click', () => {
+                const sessionKey = card.id.replace('-session', '');
+                openModal(sessionKey);
+            });
+        });
+
+        document.getElementById('modal-close').addEventListener('click', closeModal);
+
+        document.getElementById('session-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'session-modal') {
+                closeModal();
+            }
+        });
+
+        // Close modal on escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeModal();
+            }
+        });
+
+        // PWA Service Worker Registration
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js').catch(() => {});
+        }
+
+        // Prevent zoom on double tap
+        document.addEventListener('dblclick', (e) => e.preventDefault());
+
+        // Add to Home Screen prompt tracking
+        let deferredPrompt;
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            setTimeout(() => {
+                const banner = document.getElementById('install-banner');
+                if (banner) banner.classList.add('show');
+            }, 30000); // Show after 30 seconds
+        });
+
+        // Dismiss install banner
+        document.getElementById('dismiss-banner')?.addEventListener('click', () => {
+            document.getElementById('install-banner')?.classList.remove('show');
+        });
+
+        // Install button handler
+        document.getElementById('install-btn')?.addEventListener('click', async () => {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                const { outcome } = await deferredPrompt.userChoice;
+                if (outcome === 'accepted') {
+                    document.getElementById('install-banner')?.classList.remove('show');
+                }
+                deferredPrompt = null;
+            }
+        });
+    </script>
+    <div class="install-banner" id="install-banner">
+        <p>Add to Home Screen</p>
+        <button id="install-btn">Install</button>
+    </div>
+    <style>
+        /* Install Banner Styles */
+        .install-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(145deg, #2a2a2a, #1a1a1a);
+            padding: 16px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 -4px 20px rgba(0,0,0,0.5);
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+            z-index: 1000;
+        }
+
+        .install-banner.show {
+            transform: translateY(0);
+        }
+
+        .install-banner p {
+            color: #e0e0e0;
+            font-size: 0.9rem;
+            margin-right: 15px;
+        }
+
+        .install-banner button {
+            background: linear-gradient(145deg, #4dabf7, #3d8bdc);
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(77, 171, 247, 0.3);
+        }
+
+        .install-banner button:hover {
+            transform: scale(1.05);
+        }
+    </style>
+    </script>
+</body>
+</html>
